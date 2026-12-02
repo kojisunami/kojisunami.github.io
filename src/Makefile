@@ -1,4 +1,4 @@
-PROJECTS = ainfty-geometry dgla-stack what-math pde
+PROJECTS = ainfty-geometry dgla-stack micro what-math pde m 
 .PHONY: all
 all: $(PROJECTS:%=%.pdf)
 
