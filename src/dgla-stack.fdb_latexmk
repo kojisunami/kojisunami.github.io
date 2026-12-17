@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber dgla-stack"] 1797388652.62264 "dgla-stack.bcf" "dgla-stack.bbl" "dgla-stack" 1797388675.99398 0
-  "dgla-stack.bcf" 1797388675.35488 108557 dfdab4794f7a8fadb7684c247da91f22 "pdflatex"
-  "dgla-stack.bib" 1797028619.30031 10794 b7153bb016d8e253d46baad404f3fa15 ""
+["biber dgla-stack"] 1797476380.15314 "dgla-stack.bcf" "dgla-stack.bbl" "dgla-stack" 1797476398.6117 0
+  "dgla-stack.bcf" 1797476398.03086 108557 dfdab4794f7a8fadb7684c247da91f22 "pdflatex"
+  "dgla-stack.bib" 1797476358.02282 12804 0f9073a9d439f02115e08fb45ab0b59d ""
   (generated)
   "dgla-stack.bbl"
   "dgla-stack.blg"
   (rewritten before read)
-["pdflatex"] 1797388668.33918 "dgla-stack.tex" "dgla-stack.pdf" "dgla-stack" 1797388675.99552 0
+["pdflatex"] 1797476393.37834 "dgla-stack.tex" "dgla-stack.pdf" "dgla-stack" 1797476398.61288 0
   "/etc/texmf/web2c/texmf.cnf" 1769424892.38577 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/k/.texlive2025/texmf-var/fonts/tfm/lh/lh-t2a/labx1000.tfm" 1769676979.81983 3300 6abb8e321227ead2a8e929e5abc72bd3 ""
   "/home/k/.texlive2025/texmf-var/fonts/tfm/lh/lh-t2a/labx1440.tfm" 1769676976.90783 3304 6a543c07045572737981351171e0505e ""
@@ -295,12 +295,12 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1741904018 41538 c016915c1d51223b6dbbfe27341748a8 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1769426689 5467255 9a64d1b40e0b893fc5588ecce9d8accf ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1769426896 3348445 41607985cb8127f67de1e4b742144da0 ""
-  "dgla-stack.aux" 1797388675.33488 4711 a01b9425e73291e1fa9a2c8f6186f08b "pdflatex"
-  "dgla-stack.bbl" 1797388654.44686 44699 25d1c0481bed3f98c868876f59c68fd5 "biber dgla-stack"
-  "dgla-stack.out" 1797388675.33488 913 3ac0bebc0f82e06d2a39173c157f95d1 "pdflatex"
-  "dgla-stack.run.xml" 1797388675.35488 2347 b6ed8e6c8a3faac62883bf49c88c51fe "pdflatex"
+  "dgla-stack.aux" 1797476398.01486 5272 b291761576a39a595fc05e2440418314 "pdflatex"
+  "dgla-stack.bbl" 1797476382.83483 53020 49d613f41ade618359657cbe377d9edd "biber dgla-stack"
+  "dgla-stack.out" 1797476398.02686 913 3ac0bebc0f82e06d2a39173c157f95d1 "pdflatex"
+  "dgla-stack.run.xml" 1797476398.03486 2347 b6ed8e6c8a3faac62883bf49c88c51fe "pdflatex"
   "dgla-stack.tex" 1795492778.93349 34812 e362377f17a04f3e142de56d463bf46a ""
-  "dgla-stack.toc" 1797388675.35488 595 9fcf79dd8d8e3452fd7d7d621383856d "pdflatex"
+  "dgla-stack.toc" 1797476398.03886 595 9fcf79dd8d8e3452fd7d7d621383856d "pdflatex"
   "math_header.tex" 1792722266.99522 2746 b27ee9e01020400ca0529fa0726de6ae ""
   (generated)
   "dgla-stack.aux"
