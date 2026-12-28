@@ -1,5 +1,5 @@
 SHELL := /usr/bin/bash
-HTML_PROJECTS = index essay
+HTML_PROJECTS = index misc
 PDF_PROJECTS = cv-koji
 
 .PHONY: all src png
